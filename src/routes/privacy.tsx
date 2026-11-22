@@ -9,6 +9,8 @@ export const Route = createFileRoute("/privacy")({
       { name: "description", content: "How The Nesting Place collects, uses and protects the information you share with us." },
       { property: "og:title", content: "Privacy Policy — The Nesting Place" },
       { property: "og:description", content: "How we handle your information." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Privacy,

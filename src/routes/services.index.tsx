@@ -7,10 +7,12 @@ import { SERVICES, toneClasses } from "@/lib/site";
 export const Route = createFileRoute("/services/")({
   head: () => ({
     meta: [
-      { title: "Our Therapies — The Nesting Place, Ludhiana" },
+      { title: "Our Therapies | The Nesting Place, Ludhiana" },
       { name: "description", content: "Autism therapy, speech therapy, sensory therapy, special education and behavioural modification for children in Ludhiana." },
       { property: "og:title", content: "Therapies at The Nesting Place" },
       { property: "og:description", content: "Five specialised therapies for children with special needs." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Services,

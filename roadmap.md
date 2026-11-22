@@ -1,2 +1,3 @@
 - [x] Website pages
+- [x] Remove requested em dashes, proofread Home and About, and apply the uploaded logo with its matching favicon.
 - [ ] Contact form emails: Resend only delivers to its account owner's email until a domain is verified in Resend

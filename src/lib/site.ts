@@ -46,7 +46,7 @@ export const SERVICES: Service[] = [
     name: "Sensory Therapy",
     short: "Helping children feel calm, balanced and comfortable in their bodies and surroundings.",
     intro:
-      "Some children feel sounds, touch, movement or light much more — or much less — than others. Sensory therapy helps them understand and manage these feelings so daily life feels easier.",
+      "Some children experience sounds, touch, movement or light more or less intensely than others. Sensory therapy helps them understand and manage these sensations so daily life feels easier.",
     helps: ["Strong reactions to noise, textures or crowds", "Constant movement or seeking pressure", "Picky eating linked to textures", "Poor balance, coordination or body awareness"],
     approach: ["Sensory profile and observation", "Guided play with swings, textures and movement", "A personalised 'sensory diet' for home and school", "Calming strategies the whole family can use"],
     tone: "sun",
@@ -57,7 +57,7 @@ export const SERVICES: Service[] = [
     name: "Special Education Therapy",
     short: "Individual learning plans that turn 'I can't' into 'I did it!'",
     intro:
-      "Led by an RCI certified Special Educator with 12 years of experience, our special education sessions help children build reading, writing, number and life skills at their own pace.",
+      "Led by an RCI-certified special educator with 12 years of experience, our special education sessions help children build reading, writing, number and life skills at their own pace.",
     helps: ["Learning difficulties and slow progress at school", "Attention and focus challenges", "Intellectual or developmental delays", "School readiness and daily living skills"],
     approach: ["Educational assessment of strengths and needs", "An Individualised Education Plan (IEP)", "Multi-sensory teaching methods", "Coordination with parents and schools"],
     tone: "sky",

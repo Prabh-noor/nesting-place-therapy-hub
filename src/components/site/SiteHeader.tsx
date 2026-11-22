@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { Menu, Phone, X } from "lucide-react";
 import { SITE } from "@/lib/site";
+import logo from "@/assets/thenestingplace-logo.jpg.asset.json";
 
 const nav = [
   { to: "/", label: "Home" },
@@ -16,8 +17,8 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 border-b border-border bg-background/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3">
         <Link to="/" className="flex items-center gap-2">
-          <span className="blob grid h-10 w-10 place-items-center bg-primary text-xl text-primary-foreground">🪺</span>
-          <span className="font-display text-xl font-semibold text-foreground">The Nesting Place</span>
+          <img src={logo.url} alt="The Nesting Place logo" width={64} height={64} className="h-16 w-16 shrink-0 object-contain" />
+          <span className="font-display text-lg font-semibold text-foreground sm:text-xl">The Nesting Place</span>
         </Link>
         <nav className="hidden items-center gap-1 md:flex">
           {nav.map((n) => (

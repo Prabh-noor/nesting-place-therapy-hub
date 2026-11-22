@@ -7,10 +7,12 @@ import { CallBand } from "@/components/site/CallBand";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "The Nesting Place — Therapy for Special Children in Ludhiana" },
-      { name: "description", content: "Autism, speech, sensory, special education and behaviour therapy for children in Dugri, Ludhiana. Led by an RCI certified Special Educator." },
-      { property: "og:title", content: "The Nesting Place — Child Therapy in Ludhiana" },
+      { title: "The Nesting Place | Child Therapy in Ludhiana" },
+      { name: "description", content: "Autism, speech, sensory, special education and behaviour therapy for children in Dugri, Ludhiana. Led by an RCI-certified special educator." },
+      { property: "og:title", content: "The Nesting Place | Child Therapy in Ludhiana" },
       { property: "og:description", content: "A warm, safe space where children with special needs learn, grow and shine." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Index,
@@ -37,7 +39,7 @@ function Index() {
               A safe nest for every child to <span className="text-primary">grow</span> and <span className="text-secondary">shine</span>.
             </h1>
             <p className="mt-5 max-w-lg text-lg text-muted-foreground">
-              Worried about your child's development and not sure where to begin? You're not alone. We support children with special needs — and their families — with patience, expertise and lots of love.
+              Worried about your child's development and not sure where to begin? You're not alone. We support children with special needs and their families with patience, expertise and lots of love.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href={`tel:${SITE.phone}`} className="inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3.5 font-bold text-primary-foreground shadow-pop transition-transform hover:-translate-y-0.5">
@@ -54,8 +56,8 @@ function Index() {
             <div className="absolute -bottom-6 -left-4 flex items-center gap-3 rounded-2xl bg-card p-4 shadow-soft">
               <span className="grid h-11 w-11 place-items-center rounded-full bg-leaf-soft text-leaf"><Award /></span>
               <div>
-                <p className="font-display font-semibold text-foreground">RCI certified</p>
-                <p className="text-sm text-muted-foreground">12 years with CwSN</p>
+                <p className="font-display font-semibold text-foreground">RCI-certified</p>
+                <p className="text-sm text-muted-foreground">12 years of experience</p>
               </div>
             </div>
           </div>
@@ -87,7 +89,7 @@ function Index() {
       <section className="mx-auto mt-24 grid max-w-6xl gap-6 px-5 md:grid-cols-3">
         {[
           { i: Heart, t: "Love-led care", d: "Every child is accepted, celebrated and treated with kindness.", c: "bg-berry-soft text-berry" },
-          { i: Award, t: "Certified expertise", d: "Led by an RCI certified Special Educator with 12 years of experience.", c: "bg-sky-soft text-sky" },
+          { i: Award, t: "Certified expertise", d: "Led by an RCI-certified special educator with 12 years of experience.", c: "bg-sky-soft text-sky" },
           { i: Users, t: "Family partnership", d: "Parents are part of the team, with guidance you can use at home.", c: "bg-leaf-soft text-leaf" },
         ].map(({ i: Icon, t, d, c }) => (
           <div key={t} className="rounded-[1.75rem] bg-card p-7 shadow-soft">

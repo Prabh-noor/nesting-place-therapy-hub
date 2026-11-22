@@ -31,3 +31,4 @@ use the editor.
 
 - Contact form posts to a server function (src/lib/contact.functions.ts) that stores the row in contact_submissions, then emails the owner via Resend — storage first so leads survive email failures.
 - Shared business info and service content live in src/lib/site.ts; service pages are one dynamic route keyed by slug.
+- Uploaded site logos use CDN asset pointers; the matching favicon remains a small square image in public so browsers can load it directly.

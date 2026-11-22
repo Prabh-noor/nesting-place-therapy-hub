@@ -15,6 +15,8 @@ export const Route = createFileRoute("/contact")({
       { name: "description", content: "Call 8699328455 or send us a message. Visit us at Urban Estate Phase 2, Dugri, Ludhiana." },
       { property: "og:title", content: "Contact The Nesting Place" },
       { property: "og:description", content: "Talk to us about your child — call or send a message." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Contact,

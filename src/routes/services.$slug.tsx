@@ -11,13 +11,15 @@ export const Route = createFileRoute("/services/$slug")({
   },
   head: ({ loaderData }) => {
     const s = loaderData?.service;
-    if (!s) return { meta: [{ title: "Service not found — The Nesting Place" }, { name: "robots", content: "noindex" }] };
+    if (!s) return { meta: [{ title: "Service not found | The Nesting Place" }, { name: "robots", content: "noindex" }] };
     return {
       meta: [
-        { title: `${s.name} in Ludhiana — The Nesting Place` },
+        { title: `${s.name} in Ludhiana | The Nesting Place` },
         { name: "description", content: s.short },
-        { property: "og:title", content: `${s.name} — The Nesting Place` },
+        { property: "og:title", content: `${s.name} | The Nesting Place` },
         { property: "og:description", content: s.short },
+        { property: "og:type", content: "website" },
+        { name: "twitter:card", content: "summary_large_image" },
       ],
     };
   },
