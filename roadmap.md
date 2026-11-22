@@ -1,2 +1,2 @@
 - [x] Website pages
-- [ ] Contact form emails via Resend (needs RESEND_API_KEY)
+- [ ] Contact form emails: Resend only delivers to its account owner's email until a domain is verified in Resend

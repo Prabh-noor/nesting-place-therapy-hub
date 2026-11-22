@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Contact form posts to a server function (src/lib/contact.functions.ts) that stores the row in contact_submissions, then emails the owner via Resend — storage first so leads survive email failures.
+- Shared business info and service content live in src/lib/site.ts; service pages are one dynamic route keyed by slug.

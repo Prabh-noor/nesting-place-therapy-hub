@@ -1,0 +1,39 @@
+import { Link } from "@tanstack/react-router";
+import { Instagram, Mail, MapPin, Phone } from "lucide-react";
+import { SERVICES, SITE } from "@/lib/site";
+
+export function SiteFooter() {
+  return (
+    <footer className="mt-24 bg-foreground text-background">
+      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-3">
+        <div>
+          <p className="font-display text-2xl font-semibold">The Nesting Place 🪺</p>
+          <p className="mt-3 opacity-80">A safe, joyful space where every child is helped to grow at their own pace.</p>
+          <a href={SITE.instagram} target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center gap-2 font-semibold text-accent">
+            <Instagram className="h-5 w-5" /> @thenestingplace_01
+          </a>
+        </div>
+        <div>
+          <p className="font-display text-lg font-semibold">Services</p>
+          <ul className="mt-3 space-y-2 opacity-80">
+            {SERVICES.map((s) => (
+              <li key={s.slug}><Link to="/services/$slug" params={{ slug: s.slug }} className="hover:underline">{s.name}</Link></li>
+            ))}
+          </ul>
+        </div>
+        <div className="space-y-3 opacity-90">
+          <p className="font-display text-lg font-semibold">Visit or call</p>
+          <p className="flex gap-2"><MapPin className="h-5 w-5 shrink-0" />{SITE.address}</p>
+          <a href={`tel:${SITE.phone}`} className="flex gap-2"><Phone className="h-5 w-5" />{SITE.phoneDisplay}</a>
+          <a href={`mailto:${SITE.email}`} className="flex gap-2"><Mail className="h-5 w-5" />{SITE.email}</a>
+        </div>
+      </div>
+      <div className="border-t border-background/15">
+        <div className="mx-auto flex max-w-6xl flex-wrap justify-between gap-2 px-5 py-5 text-sm opacity-70">
+          <p>© {new Date().getFullYear()} The Nesting Place, Ludhiana</p>
+          <Link to="/privacy" className="hover:underline">Privacy Policy</Link>
+        </div>
+      </div>
+    </footer>
+  );
+}

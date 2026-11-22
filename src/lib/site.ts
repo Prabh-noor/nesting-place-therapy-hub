@@ -1,0 +1,85 @@
+export const SITE = {
+  name: "The Nesting Place",
+  phone: "8699328455",
+  phoneDisplay: "+91 86993 28455",
+  email: "hello@thenestingplace.in",
+  instagram: "https://www.instagram.com/thenestingplace_01/",
+  address: "#822, Ph-2, Urban Estate, Dugri, Ludhiana, Punjab",
+};
+
+export type Service = {
+  slug: string;
+  name: string;
+  short: string;
+  intro: string;
+  helps: string[];
+  approach: string[];
+  tone: "coral" | "teal" | "sun" | "sky" | "leaf";
+  emoji: string;
+};
+
+export const SERVICES: Service[] = [
+  {
+    slug: "autism-therapy",
+    name: "Autism Therapy",
+    short: "Gentle, structured support that helps autistic children connect, communicate and thrive.",
+    intro:
+      "Every autistic child sees the world in their own beautiful way. Our autism therapy meets your child where they are and builds skills step by step through play, routine and lots of encouragement.",
+    helps: ["Limited eye contact or social interaction", "Difficulty with change and transitions", "Delayed language or communication", "Repetitive behaviours or narrow interests"],
+    approach: ["A detailed first assessment and conversation with parents", "An individual plan with small, clear goals", "Play-based, structured sessions", "Regular updates and home strategies for families"],
+    tone: "coral",
+    emoji: "🧩",
+  },
+  {
+    slug: "speech-therapy",
+    name: "Speech Therapy",
+    short: "Helping little voices find words, sounds and the confidence to be heard.",
+    intro:
+      "Communication is how children share their needs, ideas and feelings. Our speech therapy supports talking, understanding and social communication in a warm, pressure-free space.",
+    helps: ["Late talking or limited vocabulary", "Unclear speech or sound errors", "Stammering", "Difficulty understanding instructions"],
+    approach: ["Speech and language assessment", "Fun activities using pictures, songs and games", "Support for alternative communication where needed", "Simple exercises parents can practise at home"],
+    tone: "teal",
+    emoji: "💬",
+  },
+  {
+    slug: "sensory-therapy",
+    name: "Sensory Therapy",
+    short: "Helping children feel calm, balanced and comfortable in their bodies and surroundings.",
+    intro:
+      "Some children feel sounds, touch, movement or light much more — or much less — than others. Sensory therapy helps them understand and manage these feelings so daily life feels easier.",
+    helps: ["Strong reactions to noise, textures or crowds", "Constant movement or seeking pressure", "Picky eating linked to textures", "Poor balance, coordination or body awareness"],
+    approach: ["Sensory profile and observation", "Guided play with swings, textures and movement", "A personalised 'sensory diet' for home and school", "Calming strategies the whole family can use"],
+    tone: "sun",
+    emoji: "🌈",
+  },
+  {
+    slug: "special-education",
+    name: "Special Education Therapy",
+    short: "Individual learning plans that turn 'I can't' into 'I did it!'",
+    intro:
+      "Led by an RCI certified Special Educator with 12 years of experience, our special education sessions help children build reading, writing, number and life skills at their own pace.",
+    helps: ["Learning difficulties and slow progress at school", "Attention and focus challenges", "Intellectual or developmental delays", "School readiness and daily living skills"],
+    approach: ["Educational assessment of strengths and needs", "An Individualised Education Plan (IEP)", "Multi-sensory teaching methods", "Coordination with parents and schools"],
+    tone: "sky",
+    emoji: "📚",
+  },
+  {
+    slug: "behavioural-modification",
+    name: "Behavioural Modification",
+    short: "Positive, kind strategies that help children manage big feelings and behaviours.",
+    intro:
+      "Behaviour is a form of communication. We work to understand what your child is telling us, then gently teach new skills and positive habits that last.",
+    helps: ["Frequent tantrums or meltdowns", "Aggression or self-injury", "Difficulty following routines", "Trouble sitting, waiting or taking turns"],
+    approach: ["Understanding the reasons behind behaviours", "Positive reinforcement and clear routines", "Teaching replacement skills", "Parent guidance for consistency at home"],
+    tone: "leaf",
+    emoji: "🌱",
+  },
+];
+
+export const toneClasses: Record<Service["tone"], { soft: string; solid: string; text: string }> = {
+  coral: { soft: "bg-coral-soft", solid: "bg-primary", text: "text-primary" },
+  teal: { soft: "bg-teal-soft", solid: "bg-secondary", text: "text-secondary" },
+  sun: { soft: "bg-sun-soft", solid: "bg-accent", text: "text-accent-foreground" },
+  sky: { soft: "bg-sky-soft", solid: "bg-sky", text: "text-sky" },
+  leaf: { soft: "bg-leaf-soft", solid: "bg-leaf", text: "text-leaf" },
+};
