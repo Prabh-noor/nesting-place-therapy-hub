@@ -1,0 +1,2 @@
+- [x] Website pages
+- [ ] Contact form emails via Resend (needs RESEND_API_KEY)
