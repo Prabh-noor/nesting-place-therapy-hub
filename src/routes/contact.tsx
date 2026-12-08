@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useServerFn } from "@tanstack/react-start";
 import { useState, type FormEvent } from "react";
-import { Instagram, Mail, MapPin, Phone } from "lucide-react";
+import { Facebook, Instagram, Mail, MapPin, Phone } from "lucide-react";
 import { toast } from "sonner";
 import { PageHero } from "@/components/site/PageHero";
 import { SITE } from "@/lib/site";
@@ -104,6 +104,7 @@ function Contact() {
             { i: MapPin, t: "Visit us", v: SITE.address, h: `https://maps.google.com/?q=${encodeURIComponent(SITE.address)}`, c: "bg-teal-soft" },
             { i: Mail, t: "Email", v: SITE.email, h: `mailto:${SITE.email}`, c: "bg-sun-soft" },
             { i: Instagram, t: "Instagram", v: "@thenestingplace_01", h: SITE.instagram, c: "bg-berry-soft" },
+            { i: Facebook, t: "Facebook", v: "The Nesting Place", h: SITE.facebook, c: "bg-sky-soft" },
           ].map(({ i: Icon, t, v, h, c }) => (
             <a key={t} href={h} target="_blank" rel="noreferrer" className={`flex gap-4 rounded-[1.5rem] ${c} p-5 transition-transform hover:-translate-y-0.5`}>
               <Icon className="h-6 w-6 shrink-0 text-foreground" />

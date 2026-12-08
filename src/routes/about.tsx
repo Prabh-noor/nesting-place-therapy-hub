@@ -44,11 +44,13 @@ function About() {
         </div>
         <div className="rounded-[2rem] bg-secondary p-8 text-secondary-foreground shadow-soft">
           <p className="font-bold uppercase tracking-widest opacity-80">Led by experience</p>
-          <p className="mt-3 font-display text-3xl font-semibold">RCI-certified special educator</p>
-          <p className="mt-3 text-lg opacity-90">With 12 years of hands-on experience working with children with special needs, our founder brings deep knowledge, calm patience and a genuine love for every child.</p>
+          <p className="mt-3 font-display text-3xl font-semibold">Gurpreet Kaur</p>
+          <p className="mt-1 text-lg font-semibold opacity-90">Founder · RCI-certified special educator</p>
+          <p className="mt-2 font-bold tracking-wide opacity-90">BA, B.Ed (Special), PGDCA, DECSE-ID</p>
+          <p className="mt-3 text-lg opacity-90">With 12 years of hands-on experience working with children with special needs, Gurpreet brings deep knowledge, calm patience and a genuine love for every child.</p>
           <div className="mt-6 grid grid-cols-2 gap-4">
             <div className="rounded-2xl bg-background/15 p-4"><p className="font-display text-4xl font-bold">12+</p><p className="opacity-90">years of experience</p></div>
-            <div className="rounded-2xl bg-background/15 p-4"><p className="font-display text-4xl font-bold">5</p><p className="opacity-90">specialised therapies</p></div>
+            <div className="rounded-2xl bg-background/15 p-4"><p className="font-display text-4xl font-bold">6</p><p className="opacity-90">specialised therapies</p></div>
           </div>
         </div>
       </section>

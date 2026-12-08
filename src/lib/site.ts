@@ -4,6 +4,7 @@ export const SITE = {
   phoneDisplay: "+91 86993 28455",
   email: "hello@thenestingplace.in",
   instagram: "https://www.instagram.com/thenestingplace_01/",
+  facebook: "https://www.facebook.com/share/1buoixAQgG/",
   address: "#822, Ph-2, Urban Estate, Dugri, Ludhiana, Punjab",
 };
 
@@ -20,17 +21,6 @@ export type Service = {
 
 export const SERVICES: Service[] = [
   {
-    slug: "autism-therapy",
-    name: "Autism Therapy",
-    short: "Gentle, structured support that helps autistic children connect, communicate and thrive.",
-    intro:
-      "Every autistic child sees the world in their own beautiful way. Our autism therapy meets your child where they are and builds skills step by step through play, routine and lots of encouragement.",
-    helps: ["Limited eye contact or social interaction", "Difficulty with change and transitions", "Delayed language or communication", "Repetitive behaviours or narrow interests"],
-    approach: ["A detailed first assessment and conversation with parents", "An individual plan with small, clear goals", "Play-based, structured sessions", "Regular updates and home strategies for families"],
-    tone: "coral",
-    emoji: "🧩",
-  },
-  {
     slug: "speech-therapy",
     name: "Speech Therapy",
     short: "Helping little voices find words, sounds and the confidence to be heard.",
@@ -42,19 +32,8 @@ export const SERVICES: Service[] = [
     emoji: "💬",
   },
   {
-    slug: "sensory-therapy",
-    name: "Sensory Therapy",
-    short: "Helping children feel calm, balanced and comfortable in their bodies and surroundings.",
-    intro:
-      "Some children experience sounds, touch, movement or light more or less intensely than others. Sensory therapy helps them understand and manage these sensations so daily life feels easier.",
-    helps: ["Strong reactions to noise, textures or crowds", "Constant movement or seeking pressure", "Picky eating linked to textures", "Poor balance, coordination or body awareness"],
-    approach: ["Sensory profile and observation", "Guided play with swings, textures and movement", "A personalised 'sensory diet' for home and school", "Calming strategies the whole family can use"],
-    tone: "sun",
-    emoji: "🌈",
-  },
-  {
     slug: "special-education",
-    name: "Special Education Therapy",
+    name: "Special Education",
     short: "Individual learning plans that turn 'I can't' into 'I did it!'",
     intro:
       "Led by an RCI-certified special educator with 12 years of experience, our special education sessions help children build reading, writing, number and life skills at their own pace.",
@@ -64,8 +43,30 @@ export const SERVICES: Service[] = [
     emoji: "📚",
   },
   {
-    slug: "behavioural-modification",
-    name: "Behavioural Modification",
+    slug: "sensory-integration",
+    name: "Sensory Integration",
+    short: "Helping children feel calm, balanced and comfortable in their bodies and surroundings.",
+    intro:
+      "Some children experience sounds, touch, movement or light more or less intensely than others. Sensory integration therapy helps them understand and manage these sensations so daily life feels easier.",
+    helps: ["Strong reactions to noise, textures or crowds", "Constant movement or seeking pressure", "Picky eating linked to textures", "Poor balance, coordination or body awareness"],
+    approach: ["Sensory profile and observation", "Guided play with swings, textures and movement", "A personalised 'sensory diet' for home and school", "Calming strategies the whole family can use"],
+    tone: "sun",
+    emoji: "🌈",
+  },
+  {
+    slug: "occupational-therapy",
+    name: "Occupational Therapy",
+    short: "Building the everyday skills children need to play, learn and do more for themselves.",
+    intro:
+      "Occupational therapy helps children gain independence in daily activities, from holding a pencil and buttoning a shirt to eating, dressing and playing with others.",
+    helps: ["Difficulty with handwriting, cutting or grasping", "Delays in dressing, eating or self-care", "Weak muscle tone, balance or coordination", "Trouble with attention and sitting still for tasks"],
+    approach: ["Assessment of motor and daily living skills", "Fun, goal-based activities for fine and gross motor skills", "Practice of real-life routines", "Home activities and guidance for parents"],
+    tone: "coral",
+    emoji: "✋",
+  },
+  {
+    slug: "behavioural-therapy",
+    name: "Behavioural Therapy",
     short: "Positive, kind strategies that help children manage big feelings and behaviours.",
     intro:
       "Behaviour is a form of communication. We work to understand what your child is telling us, then gently teach new skills and positive habits that last.",
@@ -73,6 +74,17 @@ export const SERVICES: Service[] = [
     approach: ["Understanding the reasons behind behaviours", "Positive reinforcement and clear routines", "Teaching replacement skills", "Parent guidance for consistency at home"],
     tone: "leaf",
     emoji: "🌱",
+  },
+  {
+    slug: "early-intervention",
+    name: "Early Intervention",
+    short: "Gentle, structured support in the early years that helps children connect, communicate and thrive.",
+    intro:
+      "The early years are when children learn the fastest. Our early intervention programme supports young children, including those with autism or developmental delays, meeting them where they are and building skills step by step through play, routine and lots of encouragement.",
+    helps: ["Limited eye contact or social interaction", "Difficulty with change and transitions", "Delayed language or communication", "Repetitive behaviours or narrow interests"],
+    approach: ["A detailed first assessment and conversation with parents", "An individual plan with small, clear goals", "Play-based, structured sessions", "Regular updates and home strategies for families"],
+    tone: "coral",
+    emoji: "🧩",
   },
 ];
 

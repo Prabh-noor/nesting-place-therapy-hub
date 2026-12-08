@@ -8,7 +8,7 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "The Nesting Place | Child Therapy in Ludhiana" },
-      { name: "description", content: "Autism, speech, sensory, special education and behaviour therapy for children in Dugri, Ludhiana. Led by an RCI-certified special educator." },
+      { name: "description", content: "Speech therapy, special education, sensory integration, occupational therapy, behavioural therapy and early intervention for children in Dugri, Ludhiana. Led by an RCI-certified special educator." },
       { property: "og:title", content: "The Nesting Place | Child Therapy in Ludhiana" },
       { property: "og:description", content: "A warm, safe space where children with special needs learn, grow and shine." },
       { property: "og:type", content: "website" },

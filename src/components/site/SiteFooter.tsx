@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { Instagram, Mail, MapPin, Phone } from "lucide-react";
+import { Facebook, Instagram, Mail, MapPin, Phone } from "lucide-react";
 import { SERVICES, SITE } from "@/lib/site";
 
 export function SiteFooter() {
@@ -11,6 +11,9 @@ export function SiteFooter() {
           <p className="mt-3 opacity-80">A safe, joyful space where every child is helped to grow at their own pace.</p>
           <a href={SITE.instagram} target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center gap-2 font-semibold text-accent">
             <Instagram className="h-5 w-5" /> @thenestingplace_01
+          </a>
+          <a href={SITE.facebook} target="_blank" rel="noreferrer" className="mt-2 flex items-center gap-2 font-semibold text-accent">
+            <Facebook className="h-5 w-5" /> The Nesting Place
           </a>
         </div>
         <div>
