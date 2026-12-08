@@ -8,6 +8,13 @@
       "when": 1795347990551,
       "tag": "0000_migration",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796748814819,
+      "tag": "0001_tighten_contact_insert_policy",
+      "breakpoints": true
     }
   ]
 }
