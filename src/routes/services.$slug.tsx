@@ -1,6 +1,6 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
-import { ArrowLeft, Check, Phone } from "lucide-react";
-import { SERVICES, SITE, toneClasses } from "@/lib/site";
+import { ArrowLeft, Check, MessageCircle, Phone } from "lucide-react";
+import { SERVICES, SITE, WHATSAPP_URL, toneClasses } from "@/lib/site";
 import { CallBand } from "@/components/site/CallBand";
 
 export const Route = createFileRoute("/services/$slug")({
@@ -42,10 +42,12 @@ function ServicePage() {
         <div className="blob absolute -right-20 -top-20 h-64 w-64 bg-card/60 animate-float" />
         <div className="relative mx-auto max-w-4xl px-5 py-16 animate-rise">
           <Link to="/services" className="inline-flex items-center gap-1 font-semibold text-muted-foreground hover:text-foreground"><ArrowLeft className="h-4 w-4" /> All therapies</Link>
-          <span className="mt-6 block text-6xl">{s.emoji}</span>
-          <h1 className="mt-4 text-4xl font-semibold text-foreground md:text-5xl">{s.name}</h1>
+          <h1 className="mt-6 text-4xl font-semibold text-foreground md:text-5xl">{s.name}</h1>
           <p className="mt-4 max-w-2xl text-lg text-muted-foreground">{s.intro}</p>
-          <a href={`tel:${SITE.phone}`} className="mt-7 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 font-bold text-primary-foreground shadow-pop transition-transform hover:-translate-y-0.5"><Phone className="h-5 w-5" /> Book a first chat</a>
+          <div className="mt-7 flex flex-wrap gap-3">
+            <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full bg-secondary px-6 py-3 font-bold text-secondary-foreground shadow-soft transition-transform hover:-translate-y-0.5"><MessageCircle className="h-5 w-5" /> WhatsApp us</a>
+            <a href={`tel:${SITE.phone}`} className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 font-bold text-primary-foreground shadow-pop transition-transform hover:-translate-y-0.5"><Phone className="h-5 w-5" /> Call us</a>
+          </div>
         </div>
       </section>
 
@@ -72,7 +74,7 @@ function ServicePage() {
         <h2 className="text-2xl font-semibold text-foreground">Other therapies</h2>
         <div className="mt-5 flex flex-wrap gap-3">
           {others.map((o) => (
-            <Link key={o.slug} to="/services/$slug" params={{ slug: o.slug }} className={`rounded-full ${toneClasses[o.tone].soft} px-5 py-2.5 font-semibold text-foreground transition-transform hover:-translate-y-0.5`}>{o.emoji} {o.name}</Link>
+            <Link key={o.slug} to="/services/$slug" params={{ slug: o.slug }} className={`rounded-full ${toneClasses[o.tone].soft} px-5 py-2.5 font-semibold text-foreground transition-transform hover:-translate-y-0.5`}>{o.name}</Link>
           ))}
         </div>
       </section>

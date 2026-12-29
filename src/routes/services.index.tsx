@@ -8,9 +8,9 @@ export const Route = createFileRoute("/services/")({
   head: () => ({
     meta: [
       { title: "Our Therapies | The Nesting Place, Ludhiana" },
-      { name: "description", content: "Speech therapy, special education, sensory integration, occupational therapy, behavioural therapy and early intervention for children in Ludhiana." },
+      { name: "description", content: "Explore Special Education, Early Intervention, Speech Therapy, Sensory Integration, Occupational Therapy, Behavioural Therapy and the Parents Training Programme in Ludhiana." },
       { property: "og:title", content: "Therapies at The Nesting Place" },
-      { property: "og:description", content: "Six specialised therapies for children with special needs." },
+      { property: "og:description", content: "Seven kinds of support for children and families at The Nesting Place in Ludhiana." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -28,7 +28,6 @@ function Services() {
         {SERVICES.map((s) => (
           <Link key={s.slug} to="/services/$slug" params={{ slug: s.slug }}
             className={`group flex flex-col gap-5 rounded-[1.75rem] ${toneClasses[s.tone].soft} p-7 transition-transform hover:-translate-y-1 sm:flex-row sm:items-center`}>
-            <span className="grid h-20 w-20 shrink-0 place-items-center rounded-3xl bg-card text-4xl shadow-soft">{s.emoji}</span>
             <div className="flex-1">
               <h2 className="text-2xl font-semibold text-foreground">{s.name}</h2>
               <p className="mt-1 text-muted-foreground">{s.short}</p>

@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
-import { Facebook, Instagram, Mail, MapPin, Phone } from "lucide-react";
-import { SERVICES, SITE } from "@/lib/site";
+import { Facebook, Instagram, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { SERVICES, SITE, WHATSAPP_URL } from "@/lib/site";
 
 export function SiteFooter() {
   return (
@@ -28,6 +28,7 @@ export function SiteFooter() {
           <p className="font-display text-lg font-semibold">Visit or call</p>
           <p className="flex gap-2"><MapPin className="h-5 w-5 shrink-0" />{SITE.address}</p>
           <a href={`tel:${SITE.phone}`} className="flex gap-2"><Phone className="h-5 w-5" />{SITE.phoneDisplay}</a>
+          <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" className="flex gap-2"><MessageCircle className="h-5 w-5" />WhatsApp us</a>
           <a href={`mailto:${SITE.email}`} className="flex gap-2"><Mail className="h-5 w-5" />{SITE.email}</a>
         </div>
       </div>

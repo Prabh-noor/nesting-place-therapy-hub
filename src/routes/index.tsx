@@ -1,14 +1,14 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, Award, Heart, Phone, Sparkles, Users } from "lucide-react";
+import { ArrowRight, Award, Heart, MessageCircle, Phone, Sparkles, Users } from "lucide-react";
 import hero from "@/assets/hero-child-play.jpg";
-import { SERVICES, SITE, toneClasses } from "@/lib/site";
+import { SERVICES, SITE, WHATSAPP_URL, toneClasses } from "@/lib/site";
 import { CallBand } from "@/components/site/CallBand";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "The Nesting Place | Child Therapy in Ludhiana" },
-      { name: "description", content: "Speech therapy, special education, sensory integration, occupational therapy, behavioural therapy and early intervention for children in Dugri, Ludhiana. Led by an RCI-certified special educator." },
+      { name: "description", content: "We help children with Autism, ADHD and developmental delay by providing holistic care to the neurodiverse community. Every child deserves the opportunity to grow, learn and shine." },
       { property: "og:title", content: "The Nesting Place | Child Therapy in Ludhiana" },
       { property: "og:description", content: "A warm, safe space where children with special needs learn, grow and shine." },
       { property: "og:type", content: "website" },
@@ -19,7 +19,7 @@ export const Route = createFileRoute("/")({
 });
 
 const steps = [
-  { n: "1", t: "Call or message us", d: "Tell us a little about your child. No pressure, no jargon." },
+  { n: "1", t: "Call or WhatsApp us", d: "Tell us a little about your child. No pressure, no jargon." },
   { n: "2", t: "Meet & assess", d: "We spend time with your child to understand their strengths and needs." },
   { n: "3", t: "Grow together", d: "A personal plan, regular sessions and updates you can follow at home." },
 ];
@@ -36,14 +36,17 @@ function Index() {
               <Sparkles className="h-4 w-4" /> Child therapy centre · Dugri, Ludhiana
             </span>
             <h1 className="mt-5 text-5xl font-semibold leading-tight text-foreground md:text-6xl">
-              A safe nest for every child to <span className="text-primary">grow</span> and <span className="text-secondary">shine</span>.
+              Every child learns differently
             </h1>
             <p className="mt-5 max-w-lg text-lg text-muted-foreground">
-              Worried about your child's development and not sure where to begin? You're not alone. We support children with special needs and their families with patience, expertise and lots of love.
+              We help children with Autism, ADHD and developmental delay by providing holistic care to the neurodiverse community. Every child deserves the opportunity to grow, learn and shine.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
+              <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full bg-secondary px-7 py-3.5 font-bold text-secondary-foreground shadow-soft transition-transform hover:-translate-y-0.5">
+                <MessageCircle className="h-5 w-5" /> WhatsApp us
+              </a>
               <a href={`tel:${SITE.phone}`} className="inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3.5 font-bold text-primary-foreground shadow-pop transition-transform hover:-translate-y-0.5">
-                <Phone className="h-5 w-5" /> Call {SITE.phoneDisplay}
+                <Phone className="h-5 w-5" /> Call us
               </a>
               <Link to="/services" className="inline-flex items-center gap-2 rounded-full border-2 border-foreground/15 px-7 py-3.5 font-bold text-foreground transition-colors hover:bg-muted">
                 Explore therapies <ArrowRight className="h-5 w-5" />
@@ -73,8 +76,7 @@ function Index() {
           {SERVICES.map((s) => (
             <Link key={s.slug} to="/services/$slug" params={{ slug: s.slug }}
               className={`group rounded-[1.75rem] ${toneClasses[s.tone].soft} p-7 transition-transform hover:-translate-y-1`}>
-              <span className="text-4xl transition-transform group-hover:scale-110 inline-block">{s.emoji}</span>
-              <h3 className="mt-4 text-2xl font-semibold text-foreground">{s.name}</h3>
+              <h3 className="text-2xl font-semibold text-foreground">{s.name}</h3>
               <p className="mt-2 text-muted-foreground">{s.short}</p>
               <span className="mt-4 inline-flex items-center gap-1 font-bold text-foreground">Learn more <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
             </Link>

@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { useState } from "react";
-import { Menu, Phone, X } from "lucide-react";
-import { SITE } from "@/lib/site";
+import { Menu, MessageCircle, Phone, X } from "lucide-react";
+import { SITE, WHATSAPP_URL } from "@/lib/site";
 import logo from "@/assets/thenestingplace-logo.jpg.asset.json";
 
 const nav = [
@@ -31,6 +31,9 @@ export function SiteHeader() {
           <a href={`tel:${SITE.phone}`} className="ml-2 inline-flex items-center gap-2 rounded-full bg-primary px-4 py-2 font-bold text-primary-foreground transition-transform hover:-translate-y-0.5">
             <Phone className="h-4 w-4" /> Call us
           </a>
+          <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full bg-secondary px-4 py-2 font-bold text-secondary-foreground transition-transform hover:-translate-y-0.5">
+            <MessageCircle className="h-4 w-4" /> WhatsApp us
+          </a>
         </nav>
         <button className="md:hidden" aria-label="Open menu" onClick={() => setOpen(!open)}>
           {open ? <X /> : <Menu />}
@@ -41,7 +44,8 @@ export function SiteHeader() {
           {nav.map((n) => (
             <Link key={n.to} to={n.to} onClick={() => setOpen(false)} className="rounded-xl px-3 py-2 font-semibold">{n.label}</Link>
           ))}
-          <a href={`tel:${SITE.phone}`} className="rounded-xl bg-primary px-3 py-2 font-bold text-primary-foreground">Call {SITE.phoneDisplay}</a>
+          <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" className="rounded-xl bg-secondary px-3 py-2 font-bold text-secondary-foreground">WhatsApp us</a>
+          <a href={`tel:${SITE.phone}`} className="rounded-xl bg-primary px-3 py-2 font-bold text-primary-foreground">Call us</a>
         </nav>
       )}
     </header>
