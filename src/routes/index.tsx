@@ -102,9 +102,9 @@ function Index() {
         <div className="blob absolute right-0 top-0 hidden h-96 w-96 bg-teal-soft md:block" />
         <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-5 py-12 md:grid-cols-2 md:gap-12 md:py-24">
           <div className="animate-rise">
-            <span className="inline-flex max-w-full items-center gap-2 rounded-full bg-coral-soft px-3.5 py-1.5 text-xs font-bold text-primary sm:px-4 sm:text-sm">
+            <!-- <span className="inline-flex max-w-full items-center gap-2 rounded-full bg-coral-soft px-3.5 py-1.5 text-xs font-bold text-primary sm:px-4 sm:text-sm">
               <Sparkles className="h-4 w-4 shrink-0" /> Child therapy centre · Dugri, Ludhiana
-            </span>
+            </span> -->
             <h1 className="mt-5 text-4xl font-semibold leading-tight text-foreground sm:text-5xl md:text-6xl">
               Every child learns differently
             </h1>
